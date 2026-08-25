@@ -1,3 +1,5 @@
+
+
 # Serverless Push Notification System in AWS  
 
 lambda functions of server less push notification system. This system is designed by using
@@ -10,6 +12,7 @@ AWS Lambda, SNS, RDS, and API Gateway.
 - AWS SNS
 - AWS API Gateway
 - AWS RDS
+- AWS S3
 - Python 2.7
 
 ## Problem 
@@ -31,4 +34,3 @@ AWS Lambda, SNS, RDS, and API Gateway.
 
 ## Read more
 you can find the complete blog post about this system [here](http://fartashh.github.io/post/architecting-serverless-push-notification/)
-
